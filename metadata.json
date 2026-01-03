@@ -1,0 +1,5 @@
+{
+  "name": "几何天才 AI",
+  "description": "一个互动的几何学习平台，学生可以绘制形状并获得即时的 AI 智能反馈和纠正。",
+  "requestFramePermissions": []
+}
