@@ -1,7 +1,7 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { FeedbackResponse, MistakeRecord, ReviewPlan } from "../types";
 
-const apiKey = process.env.API_KEY || '';
+const apiKey = process.env.API_KEY || 'AIzaSyC9ui--2hVMR_pOKyQqFGeyflMR0GAFMmU';
 const ai = new GoogleGenAI({ apiKey });
 
 // 1. 获取主题开场白（AI 老师进场讲解）
